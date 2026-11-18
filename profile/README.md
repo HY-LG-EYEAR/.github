@@ -16,7 +16,7 @@ The project is under development. The demonstration uses a surrogate sensor Node
 | [eyear-node](https://github.com/HY-LG-EYEAR/eyear-node) | Room-level sensing and local perception |
 | [eyear-worldmodel](https://github.com/HY-LG-EYEAR/eyear-worldmodel) | Home state and simulation |
 | [eyear-orchestrator](https://github.com/HY-LG-EYEAR/eyear-orchestrator) | Agents and central orchestration |
-| [eyear-app](https://github.com/HY-LG-EYEAR/eyear-app) | Next.js frontend and Spring Boot backend |
+| [eyear-app](https://github.com/HY-LG-EYEAR/eyear-app) | Expo (React Native) mobile app and Spring Boot backend |
 | [eyear-team](https://github.com/HY-LG-EYEAR/eyear-team) | Team coordination |
 
 ## Team
@@ -26,4 +26,4 @@ The project is under development. The demonstration uses a surrogate sensor Node
 | Jungbin Song | Agents, orchestration, and development management |
 | Banseok Shin | Sensor Node and local perception |
 | Hyochang Lee | World Model and home simulation |
-| Yewon Joung | Frontend and application backend |
+| Yewon Joung | Mobile app and application backend |
