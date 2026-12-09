@@ -81,7 +81,7 @@ A "no", an unclear answer, or no answer leaves the lights and curtain unchanged;
 
 - [Final report (PDF)](https://github.com/HY-LG-EYEAR/LG-EYEAR/blob/main/docs/SE_G05_EYEAR_Final.pdf): requirements, specification, architecture design and implementation, use cases, and discussion
 - [LaTeX source (main.tex)](https://github.com/HY-LG-EYEAR/LG-EYEAR/blob/main/docs/main.tex)
-- Final presentation: [PDF](https://github.com/HY-LG-EYEAR/LG-EYEAR/blob/main/docs/G05_EYEAR_Presentation.pdf) · [PowerPoint](https://github.com/HY-LG-EYEAR/LG-EYEAR/blob/main/docs/G05_EYEAR_Presentation.pptx) (Korean)
+- Final presentation: [PDF](https://github.com/HY-LG-EYEAR/LG-EYEAR/blob/main/docs/G05_EYEAR_ppt.pdf) · [PowerPoint](https://github.com/HY-LG-EYEAR/LG-EYEAR/blob/main/docs/G05_EYEAR_ppt.pptx) (Korean)
 
 ### ITE351 AI & Applications
 
